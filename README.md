@@ -148,6 +148,7 @@ Tools for managing and communicating during outages.
 - **[Rootly](https://rootly.com)** — Slack-native incident management.
 - **[Incident.io](https://incident.io)** — Modern incident management platform.
 - **[Better Uptime](https://betteruptime.com)** — On-call scheduling + status page + uptime monitoring.
+- **[TrustComponent Monitoring](https://www.trustcomponent.com/en/products/monitoring)** — Opens incidents from failed uptime checks and publishes updates on hosted status pages.
 
 ---
 
